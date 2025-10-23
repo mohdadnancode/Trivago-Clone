@@ -1,0 +1,155 @@
+Day 1
+
+● HTML Introduction
+
+● HTML Basic Tags
+
+● HTML Headings
+
+● Paragraph in HTML
+
+● HTML Links
+
+● Images
+
+● What is an attribute?
+
+● Style Attribute
+
+● Text formatting elements
+
+
+HTML Basics
+
+HTML Introduction → HTML (HyperText Markup Language) is the standard language for creating webpages.
+
+HTML Basic Tags → Examples: <html>, <head>, <body>, <p>, <h1>, <a>, <img>.
+
+HTML Headings → <h1> to <h6>, used for titles/subtitles.
+
+Paragraph in HTML → <p> defines a paragraph.
+
+HTML Links → <a href="url">text</a> creates hyperlinks.
+
+Images → <img src="path" alt="description"> displays images.
+
+What is an attribute? → Extra info inside a tag (e.g., href, src, alt, style).
+
+Style Attribute → Adds inline CSS, e.g., <p style="color:red;">Hello</p>.
+
+Text Formatting Elements → <b>, <i>, <u>, <strong>, <em>, <mark>, etc.
+
+____________________________________________________________________________________________________________________________________________________________________________________________
+
+
+
+Day 2
+
+# Basics of computing
+
+- Differentiate between hardware and software
+- Describe the types of programming languages
+- Explain how a computer reads code
+- Differentiate between web design and web development
+- Identify website components
+- Explain the main steps in the web development process
+- Differentiate between client-side and server-side processes
+- Identify the focus areas and common languages for front-end development
+- Identify the focus areas and common languages for back-end development
+- Differentiate between the World Wide Web and the internet
+- Explain how the cloud benefits web development
+
+
+Basics of Computing
+
+Hardware vs Software → Hardware = physical parts (CPU, RAM, keyboard). Software = programs/apps that run on hardware.
+
+Types of Programming Languages → Low-level (machine code, assembly), High-level (Python, Java, C++).
+
+How computer reads code → Source code → Compiler/Interpreter → Machine code → CPU executes.
+
+Web design vs Web development → Design = look/feel (UI/UX). Development = building functionality (coding).
+
+Website Components → Front-end (UI), Back-end (server, DB), Database, Hosting, Domain.
+
+Web Development Process → Planning → Designing → Coding → Testing → Deployment → Maintenance.
+
+Client-side vs Server-side → Client-side = runs in browser (HTML, CSS, JS). Server-side = runs on server (PHP, Node.js, Python).
+
+Front-end Development → Focus: user interface. Languages: HTML, CSS, JavaScript.
+
+Back-end Development → Focus: logic, database, server. Languages: PHP, Python, Node.js, Java.
+
+WWW vs Internet → Internet = global network. WWW = collection of websites accessed via internet.
+
+Cloud Benefits in Web Dev → Scalability, storage, hosting, easy collaboration, cost-effective.
+
+____________________________________________________________________________________________________________________________________________________________________________________________
+
+
+
+Day 3
+
+● Table in html
+● Form in html
+● Div Tag
+● Id and class attribute
+● Style tag
+● Video & Audio tag
+● Iframe
+● What is meta tag
+● Inline and Block elements
+
+
+🔹 Table
+
+A table is used to arrange data in rows and columns. It uses <table>, <tr> for rows, <th> for headings, and <td> for data cells. Example: timetable or price list.
+
+🔹 Form
+
+Forms are used to collect user input like login or signup. They include input fields, textareas, dropdowns, and submit buttons, and send data using action and method.
+
+🔹 Div Tag
+
+The <div> tag is a block container used to group elements. It helps in layout design and applying CSS styling to sections.
+
+🔹 Id and Class Attribute
+
+id is unique and used for a single element.
+
+class can be reused for multiple elements.
+Both are mainly used in CSS and JavaScript.
+
+🔹 Style Tag
+
+The <style> tag is placed in the <head> section and contains internal CSS. It defines how elements look (colors, fonts, spacing).
+
+🔹 Video & Audio Tag
+
+<video> is used to embed video files.
+
+<audio> is used to embed sound files.
+Both support controls like play, pause, autoplay, and loop.
+
+🔹 Iframe
+
+The <iframe> tag is used to embed another webpage inside the current page. For example, embedding YouTube videos or Google Maps.
+
+🔹 Meta Tag
+
+Meta tags provide information about the webpage. They define character encoding, author, keywords, description, and viewport for responsiveness.
+
+🔹 Inline and Block Elements
+
+Block elements start on a new line and take full width (e.g., <div>, <p>).
+
+Inline elements stay in the same line and take only required width (e.g., <span>, <a>, <img>).
+
+____________________________________________________________________________________________________________________________________________________________________________________________
+
+
+Day 4
+
+
+
+

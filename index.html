@@ -1,0 +1,151 @@
+-m "<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trivago Clone</title>
+    <link rel="icon" type="image/png"
+        href="Trivago_Logo___01_-_PNG_Logo_Vector_Brand_Downloads__SVG__EPS_-removebg-preview.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="#"><img src="logo.png" title="Trivago logo" alt="trivago logo" width="110px" id="logo"></a>
+            <ul class="nav-list">
+                <li><a href="#"><i class="fa-regular fa-heart"></i> Favorites</a></li>
+                <li><a href="#"><i class="fa-solid fa-globe"></i> EN · ₹</a></li>
+                <li><a href="#"><i class="fa-regular fa-circle-user"></i> Sign in</a></li>
+                <li><a href="#"><i class="fa-solid fa-bars"></i> Menu</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="save">
+            <h2>Save up to 55% on your next hotel stay</h2>
+            <p>We compare hotel prices from over 100 sites</p>
+        </div>
+        <section class="search-bar">
+            <form action="">
+                <a href="#" id="search-icon"><i class="fa-solid fa-magnifying-glass"></i></a><input type="search"
+                    class="bar" id="search" placeholder="Where to?" aria-label="Hotel search">
+                <button class="bar" id="date"><i class="fa-regular fa-calendar"></i> &nbsp; Select dates</i></button>
+                <button class="bar" id="guest"><i class="fa-solid fa-users"></i> &nbsp;&nbsp; Guest and Rooms</button>
+                <button type="submit" class="bar" id="submit">Search</button>
+            </form>
+        </section>
+        <div class="partners">
+            <img src="agoda.png" alt="logo" totle="Agoda logo" id="agoda" width="35px">
+            <img src="hotels.png" alt="Hotels logo" title="Hotels logo" id="hotels" width="90px">
+            <img src="booking.png" alt="Booking logo" title="Booking.com logo" id="booking" width="90px">
+            <img src="makemytrip.png" alt="Makemytrip logo" title="Makemytrip logo" id="makemytrip" width="60px">
+            <img src="accorlive.png" alt="Accorlive logo" title="Accorlive logo" id="accorlive" width="50px">
+            <img src="trip.png" alt="Trip logo" title="Trip logo" id="trip" width="60px">
+            <img src="oyo.png" alt="oyo logo" title="oyo logo" id="oyo" width="50px">
+            <span id="more">+100 more</span>
+        </div>
+    </div>
+    <main class="main">
+        <section class="bg">
+            <div class="bg-list">
+                <h2>Hot hotel deals right now</h2>
+                <a href="#" id="more-deals">See more deals<i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="card-container">
+                <article class="card">
+                    <div class="card-img">
+                        <img src="img3.jpg" alt="Radisson Blu Resort Goa">
+                    </div>
+                    <div class="card-content">
+                        <h3 id="head">Radisson Blu Resort Goa</h3>
+                        <ul class="rating">
+                            <li id="rate">8.9</li>
+                            <li id="ex">Excellent</li>
+                            <li><i class="fa-solid fa-location-dot"></i>Benaulim, india</li>
+                        </ul>
+                        <p id="dis">13% lower than other sites</p>
+                        <div class="border">
+                            <div class="breakfast">
+                                <p>Radisson Hotel</p>
+                                <p><i class="fa-solid fa-check"></i>Breakfast included</p>
+                            </div>
+
+                            <h2>₹17,470</h2>
+                            <ul class="bottom">
+                                <li style="font-size: 14px; margin-top: -9px;">per night</li>
+                                <li style="font-size: 14px;"><b>17 Oct - 18 Oct</b></li>
+                            </ul>
+                            <button id="deal">Check deal </button>
+                        </div>
+
+                </article>
+
+                <article class="card">
+                    <div class="card-img">
+                        <img src="img4.webp" alt="Caravela Beach Resort">
+                    </div>
+                    <div class="card-content">
+                        <h3 id="head">Caravela Beach Resort</h3>
+                        <ul class="rating">
+                            <li id="rate">8.8</li>
+                            <li id="ex">Excellent</li>
+                            <li><i class="fa-solid fa-location-dot"></i>Varca, india</li>
+                        </ul>
+                        <p id="dis">28% lower than other sites</p>
+                        <div class="border">
+                            <div class="breakfast">
+                                <p>Booking.com</p>
+                                <p><i class="fa-solid fa-check"></i>Free cancellation</p>
+                            </div>
+
+                            <h2>₹14,945</h2>
+                            <ul class="bottom">
+                                <li style="font-size: 14px; margin-top: -9px;">per night</li>
+                                <li style="font-size: 14px;"><b>5 Oct - 8 Oct</b></li>
+                            </ul>
+                            <button id="deal">Check deal </button>
+                        </div>
+
+                </article>
+
+                <article class="card">
+                    <div class="card-img">
+                        <img src="img51.jpg" alt="Reethi Faru, Bio Luxury Resort">
+                    </div>
+                    <div class="card-content">
+                        <h3 id="head">Reethi Faru, Bio Luxury Resort</h3>
+                        <ul class="rating">
+                            <li id="rate">9.2</li>
+                            <li id="ex">Excellent</li>
+                            <li><i class="fa-solid fa-location-dot"></i>Mafuri, Maldives</li>
+                        </ul>
+                        <p id="dis">10% lower than other sites</p>
+                        <div class="border">
+                            <div class="breakfast">
+                                <p>Hotel Website</p>
+                                <p><i class="fa-solid fa-check"></i>Breakfast included</p>
+                            </div>
+
+                            <h2>₹19,675</h2>
+                            <ul class="bottom">
+                                <li style="font-size: 14px; margin-top: -9px;">per night</li>
+                                <li style="font-size: 14px;"><b>13 Oct - 14 Oct</b></li>
+                            </ul>
+                            <button id="deal">Check deal </button>
+                        </div>
+
+                </article>
+            </div>
+
+        </section>
+    </main>
+
+</body>
+
+</html>
